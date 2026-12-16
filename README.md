@@ -81,8 +81,6 @@ The Power BI dashboard provides a visual overview of customer churn and helps id
 - Customer churn patterns across different categories.
 - Visual insights to support retention decisions.
 
-[View the Power BI Dashboard Screenshot](https://github.com/nirpalsolanki3473-arch/customer-and-churn/blob/main/churn_powerbi.png)
-
 ## Results
 
 **Overall Churn Rate: 26.54%** (1,869 out of 7,043 customers).
